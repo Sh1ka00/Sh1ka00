@@ -37,12 +37,12 @@ I am looking for an opportunity to join a strong team where I can apply and deve
 - ❓ Ask about anything  
   
 
-<div align="center">⚡ Do you know what programmers and cats have in common? We can both stare at the screen for hours, waiting for something to happen, and at the first mistake we panic and destroy everything around us.</div>  
+
 
 
 </td><td valign="top" width="50%">
 
-
+<div align="center">⚡ Do you know what programmers and cats have in common? We can both stare at the screen for hours, waiting for something to happen, and at the first mistake we panic and destroy everything around us.</div>
 
 </td></tr></table>  
 
